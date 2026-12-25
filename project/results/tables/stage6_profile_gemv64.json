@@ -1,0 +1,66 @@
+{
+  "event_counts": {
+    "memory": 511,
+    "other": 51019,
+    "vision": 663,
+    "attention": 3920,
+    "mlp": 2940,
+    "lm_head": 35
+  },
+  "phase_ms": {
+    "transfers": {
+      "memory": 3.838975
+    },
+    "outside_forward": {
+      "other": 1.902081
+    },
+    "first_forward": {
+      "other": 42.347122,
+      "vision": 144.900292,
+      "attention": 34.970908,
+      "mlp": 98.36254,
+      "lm_head": 1.09953
+    },
+    "decode": {
+      "other": 121.584494,
+      "attention": 33.806599,
+      "mlp": 77.949409,
+      "lm_head": 36.90238
+    }
+  },
+  "total_ms": {
+    "memory": 3.838975,
+    "other": 165.833697,
+    "vision": 144.900292,
+    "attention": 68.777507,
+    "mlp": 176.311949,
+    "lm_head": 38.00191
+  },
+  "gpu_busy_ms": 597.66433,
+  "internal_gaps_ms": 343.2759,
+  "max_gap_ms": 2.576014,
+  "gaps_over_100us": 16,
+  "run_id": "20261224T144749165559Z",
+  "task": "web-0052",
+  "output_tokens": 35,
+  "prompt_tokens": 1401,
+  "unprofiled_ms": 816.2232619997667,
+  "annotated_ms": 1292.329066000093,
+  "cuda_trace_ms": 974.7762810002314,
+  "annotated_events": {
+    "gpu_memcpy": 471,
+    "kernel": 58577,
+    "gpu_memset": 41
+  },
+  "cuda_events": {
+    "gpu_memcpy": 470,
+    "kernel": 58577,
+    "gpu_memset": 41
+  },
+  "amdahl": {
+    "target_ms": 245.08945599999998,
+    "fraction": 0.30027256929620566,
+    "speedup_2x": 1.176659247754726,
+    "speedup_limit": 1.4291279091262548
+  }
+}

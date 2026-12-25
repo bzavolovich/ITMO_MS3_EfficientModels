@@ -1,0 +1,5 @@
+group_size,task,stage,layers,count,different,mae,mse,max_abs,max_tolerance_ratio,worst_layer,actual,reference
+128,web-0052,prefill,196,803389440,128790,5.778200024063602e-07,6.419675142350939e-08,4.0,0.7788162231445312,model.language_model.layers.27.mlp.down_proj,-692.0,-688.0
+128,web-0052,decode,196,19496960,12687,3.897699632288469e-06,4.3551866160779017e-07,1.0,0.7727975845336914,model.language_model.layers.24.self_attn.q_proj,-159.0,-160.0
+64,web-0052,prefill,196,803389440,131690,5.683835108716068e-07,4.0930469529207296e-08,0.5,0.7788162231445312,model.language_model.layers.19.self_attn.q_proj,-67.0,-67.5
+64,web-0052,decode,196,19496960,12952,3.917622775693914e-06,4.2674998674691125e-07,1.0,0.7739938497543335,model.language_model.layers.24.mlp.down_proj,153.0,154.0

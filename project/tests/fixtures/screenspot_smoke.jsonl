@@ -1,0 +1,19 @@
+{"id":"desktop-0024","response":"(977, 60)"}
+{"id":"desktop-0123","response":"<tool_call>\n{\"name\":\"computer_use\",\"arguments\":{\"action\":\"left_click\",\"coordinate\":[192,122]}}\n</tool_call>"}
+{"id":"desktop-0124","response":"[465, 146]"}
+{"id":"desktop-0125","response":"(1001, 140)"}
+{"id":"desktop-0126","response":"[100, 140]"}
+{"id":"mobile-0072","response":"<tool_call>\n{\"name\":\"computer_use\",\"arguments\":{\"action\":\"mouse_move\",\"coordinate\":[108, 101]}}\n</tool_call>"}
+{"id":"mobile-0073","response":"[500,440]"}
+{"id":"mobile-0189","response":"(780, 75)"}
+{"id":"mobile-0190","response":"[505, 908]"}
+{"id":"mobile-0257","status":"oom"}
+{"id":"mobile-0306","response":"[500, 254]","status":"truncated"}
+{"id":"mobile-0307","response":"[896, 402]"}
+{"id":"mobile-0452","response":"[497, 580]"}
+{"id":"web-0051","response":"[850, 445]"}
+{"id":"web-0052","response":"[700, 140]"}
+{"id":"web-0122","status":"error"}
+{"id":"web-0123","response":"not found"}
+{"id":"web-0229","response":"[300, 340]"}
+{"id":"web-0435","response":"[118,628]"}

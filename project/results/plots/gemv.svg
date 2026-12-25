@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="438" viewBox="0 0 1130 438" role="img" aria-labelledby="title desc">
+<title id="title">GEMV и GEMM при M = 1</title><desc id="desc">A, B — медиана по 303 измерениям на проекцию. C — скорость decode по 18 общим заданиям ScreenSpot-V2, smoke.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#20272d">
+<text x="118" y="93" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">q_proj</text>
+<text x="118" y="169" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">k_proj</text>
+<text x="118" y="245" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">gate_proj</text>
+<text x="118" y="321" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">down_proj</text>
+<text x="132" y="28" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">A</text>
+<text x="160" y="28" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Время, мкс  (G = 128)</text>
+<path d="M132 353L132 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="132" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M195.75 49L195.75 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M195.75 353L195.75 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="195.75" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">30</text>
+<path d="M259.5 49L259.5 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M259.5 353L259.5 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="259.5" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">60</text>
+<path d="M323.25 49L323.25 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M323.25 353L323.25 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="323.25" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M387 49L387 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M387 353L387 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="387" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">120</text>
+<path d="M132 49L132 353" stroke="#20272d" stroke-width="1.4"/>
+<path d="M132 353L387 353" stroke="#20272d" stroke-width="1.4"/>
+<rect x="132" y="60" width="54.4" height="16" fill="#343f49"><title>25,60 мкс</title></rect>
+<rect x="132" y="79" width="76.16" height="16" fill="#99bfd5"><title>35,84 мкс</title></rect>
+<rect x="132" y="98" width="28.152" height="16" fill="#206d99"><title>13,25 мкс</title></rect>
+<rect x="132" y="136" width="28.288" height="16" fill="#343f49"><title>13,31 мкс</title></rect>
+<rect x="132" y="155" width="69.632" height="16" fill="#99bfd5"><title>32,77 мкс</title></rect>
+<rect x="132" y="174" width="19.584" height="16" fill="#206d99"><title>9,22 мкс</title></rect>
+<rect x="132" y="212" width="119.68" height="16" fill="#343f49"><title>56,32 мкс</title></rect>
+<rect x="132" y="231" width="110.5" height="16" fill="#99bfd5"><title>52,00 мкс</title></rect>
+<rect x="132" y="250" width="60.928" height="16" fill="#206d99"><title>28,67 мкс</title></rect>
+<rect x="132" y="288" width="121.856" height="16" fill="#343f49"><title>57,34 мкс</title></rect>
+<rect x="132" y="307" width="228.48" height="16" fill="#99bfd5"><title>107,52 мкс</title></rect>
+<rect x="132" y="326" width="60.928" height="16" fill="#206d99"><title>28,67 мкс</title></rect>
+<text x="435" y="28" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">B</text>
+<text x="463" y="28" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Время, мкс  (G = 64)</text>
+<path d="M435 353L435 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="435" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M498.75 49L498.75 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M498.75 353L498.75 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="498.75" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">30</text>
+<path d="M562.5 49L562.5 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M562.5 353L562.5 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="562.5" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">60</text>
+<path d="M626.25 49L626.25 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M626.25 353L626.25 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="626.25" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M690 49L690 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M690 353L690 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="690" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">120</text>
+<path d="M435 49L435 353" stroke="#20272d" stroke-width="1.4"/>
+<path d="M435 353L690 353" stroke="#20272d" stroke-width="1.4"/>
+<rect x="435" y="60" width="54.4" height="16" fill="#343f49"><title>25,60 мкс</title></rect>
+<rect x="435" y="79" width="76.16" height="16" fill="#99bfd5"><title>35,84 мкс</title></rect>
+<rect x="435" y="98" width="28.288" height="16" fill="#206d99"><title>13,31 мкс</title></rect>
+<rect x="435" y="136" width="28.288" height="16" fill="#343f49"><title>13,31 мкс</title></rect>
+<rect x="435" y="155" width="69.632" height="16" fill="#99bfd5"><title>32,77 мкс</title></rect>
+<rect x="435" y="174" width="19.584" height="16" fill="#206d99"><title>9,22 мкс</title></rect>
+<rect x="435" y="212" width="119.68" height="16" fill="#343f49"><title>56,32 мкс</title></rect>
+<rect x="435" y="231" width="111.452" height="16" fill="#99bfd5"><title>52,45 мкс</title></rect>
+<rect x="435" y="250" width="63.104" height="16" fill="#206d99"><title>29,70 мкс</title></rect>
+<rect x="435" y="288" width="121.652" height="16" fill="#343f49"><title>57,25 мкс</title></rect>
+<rect x="435" y="307" width="237.184" height="16" fill="#99bfd5"><title>111,62 мкс</title></rect>
+<rect x="435" y="326" width="60.928" height="16" fill="#206d99"><title>28,67 мкс</title></rect>
+<text x="833" y="28" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">C</text>
+<text x="861" y="28" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Decode, токенов/с</text>
+<path d="M833 353L833 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="833" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M885 49L885 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M885 353L885 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="885" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">20</text>
+<path d="M937 49L937 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M937 353L937 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="937" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">40</text>
+<path d="M989 49L989 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M989 353L989 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="989" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">60</text>
+<path d="M1041 49L1041 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1041 353L1041 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="1041" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">80</text>
+<path d="M1093 49L1093 353" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1093 353L1093 359" stroke="#20272d" stroke-width="1.4"/>
+<text x="1093" y="380" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">100</text>
+<path d="M833 49L833 353" stroke="#20272d" stroke-width="1.4"/>
+<path d="M833 353L1093 353" stroke="#20272d" stroke-width="1.4"/>
+<text x="817" y="98" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<rect x="833" y="80" width="217.175" height="24" fill="#343f49"><title>83,5 токенов/с</title></rect>
+<text x="817" y="199" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">G = 128</text>
+<rect x="833" y="167" width="170.789" height="24" fill="#99bfd5"><title>65,7 токенов/с</title></rect>
+<rect x="833" y="195" width="195.126" height="24" fill="#206d99"><title>75,0 токенов/с</title></rect>
+<text x="817" y="300" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">G = 64</text>
+<rect x="833" y="268" width="168.77" height="24" fill="#99bfd5"><title>64,9 токенов/с</title></rect>
+<rect x="833" y="296" width="199.877" height="24" fill="#206d99"><title>76,9 токенов/с</title></rect>
+<rect x="301" y="406" width="23" height="13" fill="#343f49"></rect>
+<text x="332" y="418" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">PyTorch BF16</text>
+<rect x="475" y="406" width="23" height="13" fill="#99bfd5"></rect>
+<text x="506" y="418" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">W4A16 GEMM</text>
+<rect x="676" y="406" width="23" height="13" fill="#206d99"></rect>
+<text x="707" y="418" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">W4A16 GEMV</text>
+</g></svg>

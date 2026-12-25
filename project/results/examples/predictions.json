@@ -1,0 +1,434 @@
+[
+  {
+    "file": "01-desktop-0327.png",
+    "id": "desktop-0327",
+    "title": "Открыть «Карты»",
+    "instruction": "open the map app",
+    "note": "Все три модели попали в значок между «Почтой» и «Фото».",
+    "frequency": 801,
+    "paired_tasks": 1084,
+    "image_wh": [
+      2880,
+      1800
+    ],
+    "bbox_xywh": [
+      553,
+      1688,
+      88,
+      81
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          209,
+          963
+        ],
+        "point_px": [
+          601.92,
+          1733.4
+        ],
+        "status": "hit"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          216,
+          967
+        ],
+        "point_px": [
+          622.08,
+          1740.6
+        ],
+        "status": "hit"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          212,
+          967
+        ],
+        "point_px": [
+          610.56,
+          1740.6
+        ],
+        "status": "hit"
+      }
+    }
+  },
+  {
+    "file": "02-desktop-0330.png",
+    "id": "desktop-0330",
+    "title": "Добавить слайд в PowerPoint",
+    "instruction": "insert a new slide",
+    "note": "BF16 и MLP G64 попали в New Slide. Точка G128 оказалась над вкладкой Draw.",
+    "frequency": 104,
+    "paired_tasks": 1084,
+    "image_wh": [
+      2880,
+      1800
+    ],
+    "bbox_xywh": [
+      269,
+      127,
+      113,
+      132
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          106,
+          91
+        ],
+        "point_px": [
+          305.28,
+          163.8
+        ],
+        "status": "hit"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          111,
+          42
+        ],
+        "point_px": [
+          319.68,
+          75.6
+        ],
+        "status": "miss"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          115,
+          96
+        ],
+        "point_px": [
+          331.2,
+          172.8
+        ],
+        "status": "hit"
+      }
+    }
+  },
+  {
+    "file": "03-web-0403.png",
+    "id": "web-0403",
+    "title": "Выбрать сборку PyTorch для Mac",
+    "instruction": "Choose to download PyTorch for Mac system",
+    "note": "MLP G64 выбрала соседнюю ячейку Windows. Обе другие точки внутри Mac.",
+    "frequency": 19,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1920,
+      1080
+    ],
+    "bbox_xywh": [
+      757,
+      555,
+      205,
+      40
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          420,
+          531
+        ],
+        "point_px": [
+          806.4,
+          573.48
+        ],
+        "status": "hit"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          437,
+          531
+        ],
+        "point_px": [
+          839.04,
+          573.48
+        ],
+        "status": "hit"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          536,
+          532
+        ],
+        "point_px": [
+          1029.12,
+          574.56
+        ],
+        "status": "miss"
+      }
+    }
+  },
+  {
+    "file": "04-desktop-0194.png",
+    "id": "desktop-0194",
+    "title": "Разрешить AirDrop только для контактов",
+    "instruction": "set as contacts only",
+    "note": "Обе модели INT4 попали в Contacts Only. BF16 указала на переключатель AirDrop.",
+    "frequency": 14,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1098,
+      620
+    ],
+    "bbox_xywh": [
+      471,
+      176,
+      594,
+      69
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          897,
+          206
+        ],
+        "point_px": [
+          984.906,
+          127.72
+        ],
+        "status": "miss"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          638,
+          346
+        ],
+        "point_px": [
+          700.524,
+          214.52
+        ],
+        "status": "hit"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          800,
+          346
+        ],
+        "point_px": [
+          878.4,
+          214.52
+        ],
+        "status": "hit"
+      }
+    }
+  },
+  {
+    "file": "05-mobile-0350.png",
+    "id": "mobile-0350",
+    "title": "Поменять города отправления и прибытия местами",
+    "instruction": "exchange target and source city",
+    "note": "Только BF16 попала в кнопку обмена. Обе точки INT4 ближе к названиям городов.",
+    "frequency": 27,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1080,
+      2400
+    ],
+    "bbox_xywh": [
+      457,
+      498,
+      191,
+      177
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          497,
+          244
+        ],
+        "point_px": [
+          536.76,
+          585.6
+        ],
+        "status": "hit"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          288,
+          250
+        ],
+        "point_px": [
+          311.04,
+          600.0
+        ],
+        "status": "miss"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          789,
+          240
+        ],
+        "point_px": [
+          852.12,
+          576.0
+        ],
+        "status": "miss"
+      }
+    }
+  },
+  {
+    "file": "06-mobile-0238.png",
+    "id": "mobile-0238",
+    "title": "Выключить Wi-Fi",
+    "instruction": "turn off wifi",
+    "note": "MLP G64 попала в Wi-Fi. BF16 указала на мобильные данные, G128 — на громкость.",
+    "frequency": 22,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1080,
+      2400
+    ],
+    "bbox_xywh": [
+      68,
+      423,
+      460,
+      285
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          279,
+          352
+        ],
+        "point_px": [
+          301.32,
+          844.8
+        ],
+        "status": "miss"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          869,
+          236
+        ],
+        "point_px": [
+          938.52,
+          566.4
+        ],
+        "status": "miss"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          297,
+          236
+        ],
+        "point_px": [
+          320.76,
+          566.4
+        ],
+        "status": "hit"
+      }
+    }
+  },
+  {
+    "file": "07-mobile-0422.png",
+    "id": "mobile-0422",
+    "title": "Включить автозагрузку приложений",
+    "instruction": "open app automatic download",
+    "note": "Только G128 попала в переключатель. BF16 указала на подпись App Downloads.",
+    "frequency": 9,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1170,
+      2532
+    ],
+    "bbox_xywh": [
+      915,
+      1565,
+      166,
+      111
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          253,
+          619
+        ],
+        "point_px": [
+          296.01,
+          1567.308
+        ],
+        "status": "miss"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          845,
+          644
+        ],
+        "point_px": [
+          988.65,
+          1630.608
+        ],
+        "status": "hit"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          500,
+          688
+        ],
+        "point_px": [
+          585.0,
+          1742.016
+        ],
+        "status": "miss"
+      }
+    }
+  },
+  {
+    "file": "08-web-0401.png",
+    "id": "web-0401",
+    "title": "Сначала показать самые старые записи",
+    "instruction": "Choose to sort from oldest to newest",
+    "note": "BF16 и G128 указали на нужную подпись. В разметке учтён только кружок слева.",
+    "frequency": 88,
+    "paired_tasks": 1084,
+    "image_wh": [
+      1920,
+      1080
+    ],
+    "bbox_xywh": [
+      1099,
+      587,
+      24,
+      27
+    ],
+    "predictions": {
+      "BF16": {
+        "point_1000": [
+          621,
+          552
+        ],
+        "point_px": [
+          1192.32,
+          596.16
+        ],
+        "status": "miss"
+      },
+      "ALL_G128": {
+        "point_1000": [
+          629,
+          556
+        ],
+        "point_px": [
+          1207.68,
+          600.48
+        ],
+        "status": "miss"
+      },
+      "MLP_G64": {
+        "point_1000": [
+          616,
+          518
+        ],
+        "point_px": [
+          1182.72,
+          559.44
+        ],
+        "status": "miss"
+      }
+    }
+  }
+]

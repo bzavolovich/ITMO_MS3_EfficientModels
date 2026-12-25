@@ -1,0 +1,14 @@
+[model]
+id = "mPLUG/GUI-Owl-1.5-2B-Instruct"
+revision = "528ceaec795bbfbe6103bd79e03db849feadfb24"
+processor = "Qwen3VLProcessor"
+image_processor = "Qwen2VLImageProcessorFast"
+architecture = "Qwen3VLForConditionalGeneration"
+
+[inference]
+dtype = "bfloat16"
+batch_size = 1
+max_visual_tokens = 1024
+max_new_tokens = 128
+attention = "sdpa"
+cpu_threads = 4
