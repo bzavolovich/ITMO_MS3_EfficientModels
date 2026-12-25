@@ -1,0 +1,54 @@
+{
+  "128": {
+    "2048x2048": {
+      "BN": 1,
+      "BK": 1024,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "1024x2048": {
+      "BN": 1,
+      "BK": 512,
+      "num_warps": 1,
+      "num_stages": 1
+    },
+    "6144x2048": {
+      "BN": 8,
+      "BK": 256,
+      "num_warps": 4,
+      "num_stages": 1
+    },
+    "2048x6144": {
+      "BN": 1,
+      "BK": 2048,
+      "num_warps": 4,
+      "num_stages": 1
+    }
+  },
+  "64": {
+    "2048x2048": {
+      "BN": 1,
+      "BK": 1024,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "1024x2048": {
+      "BN": 1,
+      "BK": 1024,
+      "num_warps": 2,
+      "num_stages": 1
+    },
+    "6144x2048": {
+      "BN": 4,
+      "BK": 1024,
+      "num_warps": 4,
+      "num_stages": 1
+    },
+    "2048x6144": {
+      "BN": 1,
+      "BK": 2048,
+      "num_warps": 4,
+      "num_stages": 1
+    }
+  }
+}

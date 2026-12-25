@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="278" viewBox="0 0 1220 278" role="img" aria-labelledby="title desc">
+<title id="title">GUI-Owl 2B на ScreenSpot-V2, test</title><desc id="desc">Точность и пик выделений PyTorch по 1122 заданиям на 632 скриншотах. Медианы скорости и времени по 1084 общим заданиям за два прохода. У всех моделей включены CUDA Graphs.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#20272d">
+<text x="237" y="83" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<text x="237" y="143" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4 (MLP + Attn), G = 128</text>
+<text x="237" y="203" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4 (MLP), G = 64</text>
+<text x="251" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">A</text>
+<text x="279" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Точность, %</text>
+<path d="M251 227L251 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="251" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">70</text>
+<path d="M301.5 47L301.5 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M301.5 227L301.5 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="301.5" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">75</text>
+<path d="M352 47L352 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M352 227L352 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="352" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">80</text>
+<path d="M402.5 47L402.5 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M402.5 227L402.5 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="402.5" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">85</text>
+<path d="M453 47L453 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M453 227L453 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="453" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M251 47L251 227" stroke="#20272d" stroke-width="1.4"/>
+<path d="M251 227L453 227" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(430.676 77)"><title>87,79</title><circle r="7" fill="#343f49"/></g>
+<text x="416.676" y="83" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">87,79</text>
+<g transform="translate(306.451 137)"><title>75,49</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="320.451" y="143" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">75,49</text>
+<g transform="translate(418.973 197)"><title>86,63</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="404.973" y="203" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">86,63</text>
+<text x="498" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">B</text>
+<text x="526" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Decode, токенов/с</text>
+<path d="M498 227L498 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="498" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">80</text>
+<path d="M538.4 47L538.4 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M538.4 227L538.4 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="538.4" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M578.8 47L578.8 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M578.8 227L578.8 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="578.8" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">100</text>
+<path d="M619.2 47L619.2 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M619.2 227L619.2 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="619.2" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">110</text>
+<path d="M659.6 47L659.6 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M659.6 227L659.6 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="659.6" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">120</text>
+<path d="M700 47L700 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M700 227L700 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="700" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">130</text>
+<path d="M498 47L498 227" stroke="#20272d" stroke-width="1.4"/>
+<path d="M498 227L700 227" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(541.141 77)"><title>90,7</title><circle r="7" fill="#343f49"/></g>
+<text x="555.141" y="83" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">90,7</text>
+<g transform="translate(661.744 137)"><title>120,5</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="647.744" y="143" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">120,5</text>
+<g transform="translate(622.012 197)"><title>110,7</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="636.012" y="203" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">110,7</text>
+<text x="745" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">C</text>
+<text x="773" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">До действия, мс</text>
+<path d="M745 227L745 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="745" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">620</text>
+<path d="M812.333 47L812.333 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M812.333 227L812.333 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="812.333" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">640</text>
+<path d="M879.667 47L879.667 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M879.667 227L879.667 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="879.667" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">660</text>
+<path d="M947 47L947 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M947 227L947 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="947" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">680</text>
+<path d="M745 47L745 227" stroke="#20272d" stroke-width="1.4"/>
+<path d="M745 227L947 227" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(933.557 77)"><title>676,0</title><circle r="7" fill="#343f49"/></g>
+<text x="919.557" y="83" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">676,0</text>
+<g transform="translate(776.8 137)"><title>629,4</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="790.8" y="143" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">629,4</text>
+<g transform="translate(813.803 197)"><title>640,4</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="827.803" y="203" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">640,4</text>
+<text x="992" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">D</text>
+<text x="1020" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Пик памяти, ГиБ</text>
+<path d="M992 227L992 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="992" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">2</text>
+<path d="M1059.33 47L1059.33 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1059.33 227L1059.33 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="1059.33" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">3</text>
+<path d="M1126.67 47L1126.67 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1126.67 227L1126.67 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="1126.67" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">4</text>
+<path d="M1194 47L1194 227" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1194 227L1194 233" stroke="#20272d" stroke-width="1.4"/>
+<text x="1194" y="254" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">5</text>
+<path d="M992 47L992 227" stroke="#20272d" stroke-width="1.4"/>
+<path d="M992 227L1194 227" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(1143.39 77)"><title>4,25</title><circle r="7" fill="#343f49"/></g>
+<text x="1129.39" y="83" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">4,25</text>
+<g transform="translate(1011.79 137)"><title>2,29</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="1025.79" y="143" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">2,29</text>
+<g transform="translate(1045.86 197)"><title>2,80</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="1059.86" y="203" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">2,80</text>
+</g></svg>

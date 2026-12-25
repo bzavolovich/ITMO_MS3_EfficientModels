@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="530" viewBox="0 0 1080 530" role="img" aria-labelledby="title desc">
+<title id="title">GUI-Owl 2B на ScreenSpot-V2, dev</title><desc id="desc">BF16 и W4A16 GEMM для 196 проекций. Лимит 1024 визуальных токенов. Точность и пик памяти по 150 заданиям. Медианы времени по 142 общим заданиям, число проходов — 2.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#20272d">
+<text x="139" y="82" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<text x="139" y="140" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4, G = 128</text>
+<text x="139" y="198" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4, G = 64</text>
+<text x="139" y="340" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<text x="139" y="398" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4, G = 128</text>
+<text x="139" y="456" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">INT4, G = 64</text>
+<text x="153" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">A</text>
+<text x="181" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Точность, %</text>
+<path d="M153 221L153 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="153" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">70</text>
+<path d="M219 47L219 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M219 221L219 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="219" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">75</text>
+<path d="M285 47L285 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M285 221L285 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="285" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">80</text>
+<path d="M351 47L351 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M351 221L351 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="351" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">85</text>
+<path d="M417 47L417 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M417 221L417 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="417" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M153 47L153 221" stroke="#20272d" stroke-width="1.4"/>
+<path d="M153 221L417 221" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(381.8 76)"><title>87,33</title><circle r="7" fill="#343f49"/></g>
+<text x="367.8" y="82" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">87,33</text>
+<g transform="translate(241 134)"><title>76,67</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="255" y="140" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">76,67</text>
+<g transform="translate(267.4 192)"><title>78,67</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="281.4" y="198" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">78,67</text>
+<text x="469" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">B</text>
+<text x="497" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">До действия, мс</text>
+<path d="M469 221L469 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="469" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">700</text>
+<path d="M521.8 47L521.8 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M521.8 221L521.8 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="521.8" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">750</text>
+<path d="M574.6 47L574.6 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M574.6 221L574.6 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="574.6" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">800</text>
+<path d="M627.4 47L627.4 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M627.4 221L627.4 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="627.4" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">850</text>
+<path d="M680.2 47L680.2 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M680.2 221L680.2 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="680.2" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">900</text>
+<path d="M733 47L733 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M733 221L733 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="733" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">950</text>
+<path d="M469 47L469 221" stroke="#20272d" stroke-width="1.4"/>
+<path d="M469 221L733 221" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(507.754 76)"><title>736,7</title><circle r="7" fill="#343f49"/></g>
+<text x="521.754" y="82" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">736,7</text>
+<g transform="translate(677.175 134)"><title>897,1</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="663.175" y="140" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">897,1</text>
+<g transform="translate(685.102 192)"><title>904,6</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="671.102" y="198" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">904,6</text>
+<text x="785" y="27" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">C</text>
+<text x="813" y="27" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Пик памяти, ГиБ</text>
+<path d="M785 221L785 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="785" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">2</text>
+<path d="M873 47L873 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M873 221L873 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="873" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">3</text>
+<path d="M961 47L961 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M961 221L961 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="961" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">4</text>
+<path d="M1049 47L1049 221" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1049 221L1049 227" stroke="#20272d" stroke-width="1.4"/>
+<text x="1049" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">5</text>
+<path d="M785 47L785 221" stroke="#20272d" stroke-width="1.4"/>
+<path d="M785 221L1049 221" stroke="#20272d" stroke-width="1.4"/>
+<g transform="translate(982.028 76)"><title>4,24</title><circle r="7" fill="#343f49"/></g>
+<text x="968.028" y="82" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">4,24</text>
+<g transform="translate(810.752 134)"><title>2,29</title><path d="M0 -9L8 6H-8Z" fill="#206d99"/></g>
+<text x="824.752" y="140" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">2,29</text>
+<g transform="translate(812.557 192)"><title>2,31</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="826.557" y="198" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">2,31</text>
+<text x="153" y="285" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">D</text>
+<text x="181" y="285" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Энкодер, мс</text>
+<path d="M153 479L153 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="153" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M219 305L219 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M219 479L219 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="219" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">150</text>
+<path d="M285 305L285 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M285 479L285 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="285" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">300</text>
+<path d="M351 305L351 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M351 479L351 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="351" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">450</text>
+<path d="M417 305L417 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M417 479L417 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="417" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">600</text>
+<path d="M153 305L153 479" stroke="#20272d" stroke-width="1.4"/>
+<path d="M153 479L417 479" stroke="#20272d" stroke-width="1.4"/>
+<rect x="153" y="323" width="62.6837" height="22" fill="#343f49"><title>142,5 мс</title></rect>
+<rect x="153" y="381" width="63.0475" height="22" fill="#206d99"><title>143,3 мс</title></rect>
+<rect x="153" y="439" width="63.121" height="22" fill="#bd5d1b"><title>143,5 мс</title></rect>
+<text x="469" y="285" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">E</text>
+<text x="497" y="285" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Prefill, мс</text>
+<path d="M469 479L469 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="469" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M535 305L535 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M535 479L535 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="535" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">150</text>
+<path d="M601 305L601 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M601 479L601 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="601" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">300</text>
+<path d="M667 305L667 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M667 479L667 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="667" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">450</text>
+<path d="M733 305L733 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M733 479L733 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="733" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">600</text>
+<path d="M469 305L469 479" stroke="#20272d" stroke-width="1.4"/>
+<path d="M469 479L733 479" stroke="#20272d" stroke-width="1.4"/>
+<rect x="469" y="323" width="63.5282" height="22" fill="#343f49"><title>144,4 мс</title></rect>
+<rect x="469" y="381" width="80.6243" height="22" fill="#206d99"><title>183,2 мс</title></rect>
+<rect x="469" y="439" width="81.0023" height="22" fill="#bd5d1b"><title>184,1 мс</title></rect>
+<text x="785" y="285" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">F</text>
+<text x="813" y="285" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Decode, мс</text>
+<path d="M785 479L785 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="785" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M851 305L851 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M851 479L851 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="851" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">150</text>
+<path d="M917 305L917 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M917 479L917 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="917" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">300</text>
+<path d="M983 305L983 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M983 479L983 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="983" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">450</text>
+<path d="M1049 305L1049 479" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1049 479L1049 485" stroke="#20272d" stroke-width="1.4"/>
+<text x="1049" y="506" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">600</text>
+<path d="M785 305L785 479" stroke="#20272d" stroke-width="1.4"/>
+<path d="M785 479L1049 479" stroke="#20272d" stroke-width="1.4"/>
+<rect x="785" y="323" width="187.642" height="22" fill="#343f49"><title>426,5 мс</title></rect>
+<rect x="785" y="381" width="237.334" height="22" fill="#206d99"><title>539,4 мс</title></rect>
+<rect x="785" y="439" width="240.51" height="22" fill="#bd5d1b"><title>546,6 мс</title></rect>
+</g></svg>

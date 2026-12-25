@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="747" viewBox="0 0 1120 747" role="img" aria-labelledby="title desc">
+<title id="title">CUDA Graphs при генерации</title><desc id="desc">A, B — трасса web-0052, 34 шагов decode. Вызовы CUDA Graphs учтены в числе запусков. C, D — медианы по 18 общим заданиям ScreenSpot-V2 без профайлера.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#20272d">
+<text x="293" y="30" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">A</text>
+<text x="321" y="30" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Трасса GPU, мс</text>
+<text x="780" y="30" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">B</text>
+<text x="808" y="30" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Запуски на шаг</text>
+<rect x="295" y="52" width="23" height="13" fill="#206d99"></rect>
+<text x="326" y="64" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">Работа GPU</text>
+<rect x="469" y="52" width="23" height="13" fill="#99bfd5"></rect>
+<text x="500" y="64" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">Паузы</text>
+<path d="M293 398L293 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="293" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M395.75 85L395.75 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M395.75 398L395.75 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="395.75" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">200</text>
+<path d="M498.5 85L498.5 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M498.5 398L498.5 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="498.5" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">400</text>
+<path d="M601.25 85L601.25 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M601.25 398L601.25 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="601.25" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">600</text>
+<path d="M704 85L704 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M704 398L704 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="704" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">800</text>
+<path d="M293 85L293 398" stroke="#20272d" stroke-width="1.4"/>
+<path d="M293 398L704 398" stroke="#20272d" stroke-width="1.4"/>
+<path d="M780 398L780 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="780" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">0</text>
+<path d="M855 85L855 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M855 398L855 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="855" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">500</text>
+<path d="M930 85L930 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M930 398L930 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="930" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">1000</text>
+<path d="M1005 85L1005 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1005 398L1005 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="1005" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">1500</text>
+<path d="M1080 85L1080 398" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1080 398L1080 404" stroke="#20272d" stroke-width="1.4"/>
+<text x="1080" y="425" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">2000</text>
+<path d="M780 85L780 398" stroke="#20272d" stroke-width="1.4"/>
+<path d="M780 398L1080 398" stroke="#20272d" stroke-width="1.4"/>
+<text x="14" y="126" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<text x="279" y="109" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">Eager</text>
+<rect x="293" y="93" width="190.378" height="20" fill="#206d99"><title>370,6 мс</title></rect>
+<rect x="483.378" y="93" width="58.6217" height="20" fill="#99bfd5"><title>114,1 мс</title></rect>
+<rect x="780" y="93" width="260.55" height="20" fill="#343f49"><title>1737</title></rect>
+<text x="279" y="143" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">CUDA Graphs</text>
+<rect x="293" y="127" width="191.217" height="20" fill="#206d99"><title>372,2 мс</title></rect>
+<rect x="484.217" y="127" width="18.916" height="20" fill="#99bfd5"><title>36,8 мс</title></rect>
+<rect x="780" y="127" width="33.75" height="20" fill="#343f49"><title>225</title></rect>
+<text x="14" y="228" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">G = 128</text>
+<text x="279" y="194" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMM</text>
+<rect x="293" y="178" width="245.886" height="20" fill="#206d99"><title>478,6 мс</title></rect>
+<rect x="538.886" y="178" width="71.3833" height="20" fill="#99bfd5"><title>138,9 мс</title></rect>
+<rect x="780" y="178" width="247.95" height="20" fill="#343f49"><title>1653</title></rect>
+<text x="279" y="228" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV</text>
+<rect x="293" y="212" width="139.247" height="20" fill="#206d99"><title>271,0 мс</title></rect>
+<rect x="432.247" y="212" width="172.437" height="20" fill="#99bfd5"><title>335,6 мс</title></rect>
+<rect x="780" y="212" width="247.95" height="20" fill="#343f49"><title>1653</title></rect>
+<text x="279" y="262" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV + CUDA Graphs</text>
+<rect x="293" y="246" width="139.721" height="20" fill="#206d99"><title>272,0 мс</title></rect>
+<rect x="432.721" y="246" width="18.8727" height="20" fill="#99bfd5"><title>36,7 мс</title></rect>
+<rect x="780" y="246" width="33.75" height="20" fill="#343f49"><title>225</title></rect>
+<text x="14" y="347" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">G = 64</text>
+<text x="279" y="313" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMM</text>
+<rect x="293" y="297" width="248.337" height="20" fill="#206d99"><title>483,4 мс</title></rect>
+<rect x="541.337" y="297" width="76.7471" height="20" fill="#99bfd5"><title>149,4 мс</title></rect>
+<rect x="780" y="297" width="247.95" height="20" fill="#343f49"><title>1653</title></rect>
+<text x="279" y="347" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV</text>
+<rect x="293" y="331" width="140.343" height="20" fill="#206d99"><title>273,2 мс</title></rect>
+<rect x="433.343" y="331" width="173.386" height="20" fill="#99bfd5"><title>337,5 мс</title></rect>
+<rect x="780" y="331" width="247.95" height="20" fill="#343f49"><title>1653</title></rect>
+<text x="279" y="381" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV + CUDA Graphs</text>
+<rect x="293" y="365" width="141.997" height="20" fill="#206d99"><title>276,4 мс</title></rect>
+<rect x="434.997" y="365" width="18.7972" height="20" fill="#99bfd5"><title>36,6 мс</title></rect>
+<rect x="780" y="365" width="33.75" height="20" fill="#343f49"><title>225</title></rect>
+<text x="198" y="480" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">C</text>
+<text x="226" y="480" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">До действия, мс</text>
+<text x="690" y="480" text-anchor="start" font-size="21" font-weight="700" fill="#20272d">D</text>
+<text x="718" y="480" text-anchor="start" font-size="20" font-weight="400" fill="#20272d">Decode, токенов/с</text>
+<text x="184" y="537" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">BF16</text>
+<text x="184" y="588" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV, G = 128</text>
+<text x="184" y="639" text-anchor="end" font-size="18" font-weight="400" fill="#20272d">GEMV, G = 64</text>
+<g transform="translate(494 721)"><title></title><circle r="7" fill="#343f49"/></g>
+<text x="510" y="727" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">Eager</text>
+<g transform="translate(608 721)"><title></title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<text x="624" y="727" text-anchor="start" font-size="18" font-weight="400" fill="#20272d">CUDA Graphs</text>
+<path d="M198 659L198 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="198" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">600</text>
+<path d="M263 506L263 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M263 659L263 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="263" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">650</text>
+<path d="M328 506L328 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M328 659L328 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="328" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">700</text>
+<path d="M393 506L393 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M393 659L393 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="393" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">750</text>
+<path d="M458 506L458 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M458 659L458 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="458" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">800</text>
+<path d="M523 506L523 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M523 659L523 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="523" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">850</text>
+<path d="M588 506L588 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M588 659L588 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="588" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">900</text>
+<path d="M198 506L198 659" stroke="#20272d" stroke-width="1.4"/>
+<path d="M198 659L588 659" stroke="#20272d" stroke-width="1.4"/>
+<path d="M391.49 531L344.714 531" stroke="#899198" stroke-width="2"/>
+<g transform="translate(391.49 531)"><title>748,8</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(344.714 531)"><title>712,9</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<path d="M477.706 582L265.474 582" stroke="#899198" stroke-width="2"/>
+<g transform="translate(477.706 582)"><title>815,2</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(265.474 582)"><title>651,9</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<path d="M514.288 633L270.854 633" stroke="#899198" stroke-width="2"/>
+<g transform="translate(514.288 633)"><title>843,3</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(270.854 633)"><title>656,0</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<path d="M690 659L690 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="690" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">60</text>
+<path d="M755 506L755 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M755 659L755 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="755" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">70</text>
+<path d="M820 506L820 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M820 659L820 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="820" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">80</text>
+<path d="M885 506L885 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M885 659L885 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="885" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">90</text>
+<path d="M950 506L950 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M950 659L950 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="950" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">100</text>
+<path d="M1015 506L1015 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1015 659L1015 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="1015" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">110</text>
+<path d="M1080 506L1080 659" stroke="#e3e6e8" stroke-width="1"/>
+<path d="M1080 659L1080 665" stroke="#20272d" stroke-width="1.4"/>
+<text x="1080" y="686" text-anchor="middle" font-size="17" font-weight="400" fill="#20272d">120</text>
+<path d="M690 506L690 659" stroke="#20272d" stroke-width="1.4"/>
+<path d="M690 659L1080 659" stroke="#20272d" stroke-width="1.4"/>
+<path d="M815.972 531L864.503 531" stroke="#899198" stroke-width="2"/>
+<g transform="translate(815.972 531)"><title>79,4</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(864.503 531)"><title>86,8</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<path d="M776.813 582L1055.54 582" stroke="#899198" stroke-width="2"/>
+<g transform="translate(776.813 582)"><title>73,4</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(1055.54 582)"><title>116,2</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+<path d="M756.107 633L1050.13 633" stroke="#899198" stroke-width="2"/>
+<g transform="translate(756.107 633)"><title>70,2</title><circle r="7" fill="#343f49"/></g>
+<g transform="translate(1050.13 633)"><title>115,4</title><path d="M0 -9L9 0L0 9L-9 0Z" fill="#bd5d1b"/></g>
+</g></svg>
